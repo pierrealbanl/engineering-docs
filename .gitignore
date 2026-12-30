@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Production builds
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors and IDEs
+.idea/
+.claude/*
+!.claude/skills/
+.vscode/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Test and coverage output
+coverage/
+
+# TypeScript incremental build information
+*.tsbuildinfo
+
+# Vite cache
+.vite/
+
+# Audit reports, never committed
+frontend-standards-audit-*.md

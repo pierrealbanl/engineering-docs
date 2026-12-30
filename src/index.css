@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&display=swap');
+
+:root {
+  --color-surface-page: #ffffff;
+  --color-surface-subtle: #f4f4f4;
+  --color-text-primary: #161616;
+  --color-text-secondary: #525252;
+  --color-text-helper: #6f6f6f;
+  --color-text-placeholder: #a8a8a8;
+  --color-icon-primary: #161616;
+  --color-icon-secondary: #525252;
+  --color-field: #f4f4f4;
+  --color-border-subtle: #e0e0e0;
+  --color-border-strong: #8d8d8d;
+  --color-border-note: #8d8d8d;
+  --color-interactive: #0f62fe;
+  --color-link: #0f62fe;
+  --color-link-hover: #0043ce;
+  --color-focus: #0f62fe;
+  --color-highlight: #d0e2ff;
+  --color-highlight-text: #161616;
+  --color-hover: #e8e8e8;
+  --color-selected: #e0e0e0;
+  --color-selected-hover: #d1d1d1;
+  --color-support-info: #0043ce;
+  --color-support-success: #24a148;
+  --color-support-warning: #f1c21b;
+  --color-support-danger: #da1e28;
+  --color-support-tip: #8a3ffc;
+  --color-header-background: #ffffff;
+  --color-header-border: #e0e0e0;
+  --color-header-border-strong: #8d8d8d;
+  --color-header-hover: #e8e8e8;
+  --color-header-search: #f4f4f4;
+  --color-header-search-hover: #e8e8e8;
+  --color-header-text: #161616;
+  --color-header-text-muted: #6f6f6f;
+  --color-header-focus: #0f62fe;
+  --color-code-background: #262626;
+  --color-code-border: #393939;
+  --color-code-hover: #333333;
+  --color-code-text: #f4f4f4;
+  --color-code-helper: #a8a8a8;
+  --color-overlay: rgba(0, 0, 0, 0.6);
+
+  --font-family-sans: 'IBM Plex Sans', Arial, sans-serif;
+  --font-family-mono: 'IBM Plex Mono', monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --line-height-base: 1.625;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --line-height-xl: 1.4;
+  --font-size-2xl: 1.875rem;
+  --line-height-2xl: 1.25;
+  --font-size-display: 3.5rem;
+  --line-height-display: 1.08;
+  --line-height-sm: 1.375;
+  --line-height-code: 1.625;
+
+  --spacing-2xs: 0.25rem;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 2.5rem;
+  --spacing-3xl: 3rem;
+  --spacing-4xl: 4rem;
+  --spacing-section: 5rem;
+  --spacing-scroll-offset: 5rem;
+
+  --width-sidebar: 20rem;
+  --width-sidebar-mobile: 20rem;
+  --width-table-of-contents: 20rem;
+  --width-heading: 48rem;
+  --width-search-trigger: 14.5rem;
+  --width-search-dialog: 38rem;
+  --width-callout-symbol: 3rem;
+  --height-header: 3rem;
+  --height-nav-item: 2.5rem;
+  --height-control: 2.5rem;
+  --height-search-trigger: 2rem;
+  --height-search-field: 3rem;
+  --height-search-result: 3.5rem;
+  --height-code-toolbar: 3rem;
+
+  --border-width-hairline: 1px;
+  --border-width-emphasis: 4px;
+  --border-width-active: 3px;
+  --border-width-focus: 2px;
+  --duration-fast: 180ms;
+  --shadow-panel: 0.5rem 0 1.5rem rgba(0, 0, 0, 0.15);
+  --shadow-dialog: 0 0.75rem 2.25rem rgba(0, 0, 0, 0.35);
+  --z-backdrop: 20;
+  --z-sidebar: 30;
+  --z-header: 40;
+  --z-skip-link: 100;
+
+  font-family: var(--font-family-sans);
+  color: var(--color-text-primary);
+  background: var(--color-surface-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-theme='dark'] {
+  --color-surface-page: #161616;
+  --color-surface-subtle: #262626;
+  --color-text-primary: #f4f4f4;
+  --color-text-secondary: #c6c6c6;
+  --color-text-helper: #a8a8a8;
+  --color-text-placeholder: #6f6f6f;
+  --color-icon-primary: #f4f4f4;
+  --color-icon-secondary: #c6c6c6;
+  --color-field: #262626;
+  --color-border-subtle: #393939;
+  --color-border-strong: #6f6f6f;
+  --color-border-note: #6f6f6f;
+  --color-interactive: #4589ff;
+  --color-link: #78a9ff;
+  --color-link-hover: #a6c8ff;
+  --color-focus: #ffffff;
+  --color-highlight: #001d6c;
+  --color-highlight-text: #f4f4f4;
+  --color-hover: #333333;
+  --color-selected: #393939;
+  --color-selected-hover: #4c4c4c;
+  --color-support-info: #4589ff;
+  --color-support-success: #42be65;
+  --color-support-warning: #f1c21b;
+  --color-support-danger: #fa4d56;
+  --color-support-tip: #be95ff;
+  --color-header-background: #161616;
+  --color-header-border: #393939;
+  --color-header-border-strong: #525252;
+  --color-header-hover: #353535;
+  --color-header-search: #262626;
+  --color-header-search-hover: #333333;
+  --color-header-text: #f4f4f4;
+  --color-header-text-muted: #c6c6c6;
+  --color-header-focus: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  min-width: 20rem;
+  min-height: 100vh;
+  margin: 0;
+}
+button,
+input {
+  font: inherit;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+::selection {
+  background: var(--color-highlight);
+  color: var(--color-highlight-text);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+[tabindex='0']:focus-visible {
+  outline: var(--border-width-focus) solid var(--color-focus);
+  outline-offset: calc(var(--border-width-focus) * -1);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --font-size-display: 3rem;
+    --spacing-section: 4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --font-size-display: 2.5rem;
+    --spacing-section: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
